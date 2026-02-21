@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+model/
+dataset/
+workdir/
+*.bin
+*.safetensors
+*.pth
